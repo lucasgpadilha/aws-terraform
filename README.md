@@ -1,5 +1,11 @@
 # 🚀 Portfolio Infrastructure
 
+> **Desativado em 2026-12.** O site foi migrado para outro servidor e esta
+> infraestrutura foi destruída: o `main` não declara mais nenhum recurso, então o
+> `terraform apply` remove o que existia. O código que criava a infraestrutura está
+> na tag [`aws-final`](https://github.com/lucasgpadilha/aws-terraform/tree/aws-final).
+> O restante deste README descreve aquela versão.
+
 Infrastructure as Code (Terraform) para deploy do portfólio na AWS.
 
 ## Arquitetura
